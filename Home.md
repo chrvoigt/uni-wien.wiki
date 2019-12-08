@@ -1,9 +1,14 @@
-# Use Case 
+## Use Case & User Story
 
-# Use of Kanban 
 
-# User Stories 
+## Rollen im Team 
+[chrvoigt ](https://github.com/chrvoigt/uni-wien) - Starting Structure (HTML) 
+[uni-wien-PM ](https://github.com/uni-wien-PM/uni-wien)- Starting Layout (CSS changes) 
 
-# Versions (Releases)
+## Use of Kanban 
+
+## User Stories 
+
+## Versions (Releases)
 
 
