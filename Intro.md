@@ -7,6 +7,8 @@ wix.com was yesterday
 ## Rollen im Team 
 [chrvoigt ](https://github.com/chrvoigt/uni-wien) - Starting Structure (HTML)  
 [uni-wien-PM ](https://github.com/uni-wien-PM/uni-wien)- Starting Layout (CSS changes)  
+           - coordinating changes (e.g. Kanban, who reviews next pull)  
+           - coordinating wiki (Kanban, Branches, Contribution Guidelines and GitHub Hosting)   
 
 ## Use of Kanban 
 
