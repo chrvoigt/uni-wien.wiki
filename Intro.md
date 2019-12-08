@@ -13,7 +13,5 @@ wix.com was yesterday
 ## Our Kanban (Project board)
 We started with a 'basic Kanban' template, added a column 'testing' and renamed 'done' into 'approved'.
 
-## Online Version 
+**Online Version**
 <code><pre> https://chrvoigt.github.io/uni-wien/#about </code></pre>
-[GitHub Hosted Master Branch ](https://chrvoigt.github.io/uni-wien/#about)
-
