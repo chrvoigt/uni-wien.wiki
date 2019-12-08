@@ -10,7 +10,7 @@ wix.com was yesterday
            - coordinating changes (e.g. Kanban, who reviews next pull)  
            - coordinating wiki (Kanban, Branches, Contribution Guidelines and GitHub Hosting)   
 
-## Our Kanban (Projectboard)
+## Our Kanban (Project board)
 We started with a 'basic Kanban' template, added a column 'testing' and renamed 'done' into 'approved'.
 
 
