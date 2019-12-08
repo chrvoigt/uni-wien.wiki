@@ -1,3 +1,3 @@
-[Intro ](https://github.com/chrvoigt/uni-wien/wiki/Intro)
+[Introduction ](https://github.com/chrvoigt/uni-wien/wiki/Intro)
 
-[User Stories and Issues](https://github.com/chrvoigt/uni-wien/wiki/User-Stories) 
+[PM Experience](https://github.com/chrvoigt/uni-wien/wiki/PM-Experiences) 
